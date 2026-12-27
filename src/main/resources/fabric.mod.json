@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "subpets",
+  "version": "1.0.0",
+  "name": "Sub Pets",
+  "description": "A baby dog or cat for every new YouTube subscriber",
+  "environment": "*",
+  "entrypoints": { "main": ["com.noxeryn.subpets.SubPets"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
